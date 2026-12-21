@@ -13,7 +13,7 @@
     "@emotion/react": "^11.14.0",
     "@mantine/core": "^8.3.18",
     "@mantine/hooks": "^8.3.18",
-    "@tabler/icons-react": "^3.59.0",
+    "@tabler/icons-react": "^3.60.0",
     "cors": "^2.8.6",
     "next": "15.5.31",
     "react": "^19.3.1",
