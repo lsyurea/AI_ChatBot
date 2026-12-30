@@ -13,7 +13,7 @@
     "@emotion/react": "^11.14.0",
     "@mantine/core": "^8.3.18",
     "@mantine/hooks": "^8.3.18",
-    "@tabler/icons-react": "^3.63.0",
+    "@tabler/icons-react": "^3.64.0",
     "cors": "^2.8.6",
     "next": "15.5.31",
     "react": "^19.3.1",
@@ -36,7 +36,7 @@
     "brace-expansion@^1.1.7": "^1.1.22",
     "glob": "^15.0.8",
     "minimatch@^3.0.4": "^3.1.5",
-    "minimatch": "^11.0.17",
+    "minimatch": "^11.0.31",
     "postcss": "^8.5.35"
   }
 }
